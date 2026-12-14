@@ -968,10 +968,10 @@
             } = window.CKEDITOR_PREMIUM_FEATURES;
 
             const LICENSE_KEY =
-                'eyJhbGciOiJFUzI1NiJ9.eyJleHAiOjE3OTQxODIzOTksImp0aSI6IjI1ZDA4NDFmLWQ4OTQtNDI5ZC1iMjQxLTMwMTA1MjU2ZjEwOSIsInVzYWdlRW5kcG9pbnQiOiJodHRwczovL3Byb3h5LWV2ZW50LmNrZWRpdG9yLmNvbSIsImRpc3RyaWJ1dGlvbkNoYW5uZWwiOlsiY2xvdWQiLCJkcnVwYWwiLCJzaCJdLCJ3aGl0ZUxhYmVsIjp0cnVlLCJsaWNlbnNlVHlwZSI6InRyaWFsIiwiZmVhdHVyZXMiOlsiKiJdLCJ2YyI6IjUwYmVmYzA0In0.5o2kYyzNBxLR3W3dCx9VnwJPJlTAWNUYX7fifaD6gT2b7IBJxlpZBzyGvg9YNTIc9fzYA-KQorVvtNZoLRf5KQ';
+                'eyJhbGciOiJFUzI1NiJ9.eyJleHAiOjE3OTg1MDIzOTksImp0aSI6IjE0MjQxYTAwLTgwZDItNDNiYi1iZGIyLTYxNjE5NmMzNTYxMCIsInVzYWdlRW5kcG9pbnQiOiJodHRwczovL3Byb3h5LWV2ZW50LmNrZWRpdG9yLmNvbSIsImRpc3RyaWJ1dGlvbkNoYW5uZWwiOlsiY2xvdWQiLCJkcnVwYWwiLCJzaCJdLCJ3aGl0ZUxhYmVsIjp0cnVlLCJsaWNlbnNlVHlwZSI6InRyaWFsIiwiZmVhdHVyZXMiOlsiKiJdLCJ2YyI6IjU0YmZmNGRlIn0.aL0Its0CUWFN0bmYOX8KzDc-X7CwqO_Vastn8RoS5pD5tVQKFo9V5RG7Eb0N0Ut4K9tSzU3n9MD_5LRbrXLjTQ';
 
             const CLOUD_SERVICES_TOKEN_URL =
-                'https://36kmqhtp8hmv.cke-cs.com/token/dev/52fd82e0afcc456c8c70591c5b329402af38c45c415e0e32afe0f1f2eed9?limit=10';
+                'https://jpw22nta6hrh.cke-cs.com/token/dev/400a073928d6fcc9360be5fe2065ed8b85e3ac2467d4530076d9265bcd04?limit=10';
 
 
             const editorConfig = {
